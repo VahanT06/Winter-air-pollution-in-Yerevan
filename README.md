@@ -11,7 +11,7 @@ from a citizen sensor network, combined with hourly reanalysis weather.
 **The answer: both, but not in the same way. Weather decides *which days* are
 bad. People decide that there is anything to trap.**
 
- **[Read the report](report.pdf)** · [Source](report.Rmd)
+ **[Read the report](report.pdf)** | [Source](report.Rmd)
 
 A group project for **DS116 Data Visualization**, American University of
 Armenia, autumn 2026, by **Vahan Tonoyan, Arsen Kocharyan and Nare Davtyan**.
