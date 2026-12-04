@@ -8,14 +8,14 @@ secrets.*
 *_secret*
 *token*
 
-# R
+# ---- R session state (can contain pasted data, paths, history) ----
 .Rhistory
-.RData
 .Rapp.history
-.Rproj.user/
+.RData
 .Ruserdata
+.Rproj.user/
 
-# knitr / rmarkdown output
+# ---- knitr / rmarkdown output ----
 # docs/index.html is the published copy and IS committed; this is the local one
 report.html
 report_files/
@@ -24,7 +24,7 @@ report_files/
 *.knit.md
 *.utf8.md
 
-# OS
+# ---- OS clutter ----
 .DS_Store
 Thumbs.db
 desktop.ini
