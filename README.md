@@ -110,10 +110,3 @@ them. Every headline number is recomputed five ways in the robustness table.
   survey and emission-factor data, and is an indication rather than a
   measurement.
 - Three winters is three observations. We do not claim a trend.
-
-## Licence
-
-Code and text: [MIT](LICENSE). Data files are redistributed for reproducibility
-and remain under their original terms: Sensor.community under its open data
-licence, and Open-Meteo / ERA5 (Copernicus) for non-commercial use with
-attribution. The two published-figure tables carry their source in every row.
